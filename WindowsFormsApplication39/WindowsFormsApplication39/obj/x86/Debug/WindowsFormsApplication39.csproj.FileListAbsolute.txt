@@ -1,0 +1,9 @@
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\WindowsFormsApplication39.Form1.resources
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\WindowsFormsApplication39.Properties.Resources.resources
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\bin\Debug\WindowsFormsApplication39.exe
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\bin\Debug\WindowsFormsApplication39.pdb
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\WindowsFormsApplication39.exe
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsFormsApplication39\WindowsFormsApplication39\obj\x86\Debug\WindowsFormsApplication39.pdb
